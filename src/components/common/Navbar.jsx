@@ -255,11 +255,14 @@ export default function Navbar() {
         onClose={() => setMobileOpen(false)}
         PaperProps={{
           sx: {
-            width: { xs: "100%", sm: 440 },
-            maxWidth: "100%",
+            // Phones: nearly full sheet. Tablet/desktop: ~35% of the viewport
+            // so the panel is clearly wider than its buttons.
+            width: { xs: "100%", sm: "min(520px, 85vw)", md: "35vw" },
+            minWidth: { md: 420 },
+            maxWidth: { xs: "100%", md: 640 },
             bgcolor: "#fff",
-            px: { xs: 3, sm: 4 },
-            py: { xs: 3, sm: 4 },
+            px: { xs: 3, sm: 4, md: 4.5 },
+            py: { xs: 3, sm: 4, md: 4.5 },
           },
         }}
       >
