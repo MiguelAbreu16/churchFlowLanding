@@ -78,6 +78,12 @@ export const ATTACH_PAYPAL = gql`
   }
 `;
 
+export const TRACK_LANDING_VISIT = gql`
+  mutation TrackLandingVisit {
+    trackLandingVisit
+  }
+`;
+
 export const SUBMIT_CONTACT_INQUIRY = gql`
   mutation SubmitContactInquiry(
     $name: String!

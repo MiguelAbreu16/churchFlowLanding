@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import ScrollToTop from "./components/common/ScrollToTop";
+import useLandingVisitTracker from "./hooks/useLandingVisitTracker";
 import HomePage from "./pages/HomePage";
 import PricingPage from "./pages/PricingPage";
 import RegisterPage from "./pages/RegisterPage";
@@ -10,6 +11,8 @@ import NotFoundPage from "./pages/NotFoundPage";
 import ContactPage from "./pages/ContactPage";
 
 export default function App() {
+  useLandingVisitTracker();
+
   return (
     <>
       <ScrollToTop />
