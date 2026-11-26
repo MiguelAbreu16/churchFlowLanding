@@ -253,16 +253,27 @@ export default function Navbar() {
         anchor="right"
         open={mobileOpen}
         onClose={() => setMobileOpen(false)}
-        PaperProps={{
-          sx: {
-            // Phones: nearly full sheet. Tablet/desktop: ~35% of the viewport
-            // so the panel is clearly wider than its buttons.
-            width: { xs: "100%", sm: "min(520px, 85vw)", md: "35vw" },
-            minWidth: { md: 420 },
-            maxWidth: { xs: "100%", md: 640 },
-            bgcolor: "#fff",
-            px: { xs: 3, sm: 4, md: 4.5 },
-            py: { xs: 3, sm: 4, md: 4.5 },
+        // MUI v9: PaperProps is ignored — width must go on slotProps.paper
+        // or the drawer shrink-wraps to the buttons (looks ~25% wide).
+        slotProps={{
+          paper: {
+            sx: {
+              boxSizing: "border-box",
+              width: {
+                xs: "92vw",
+                sm: "50vw",
+                md: "40vw",
+              },
+              minWidth: {
+                xs: 320,
+                sm: 380,
+                md: 420,
+              },
+              maxWidth: "100vw",
+              bgcolor: "#fff",
+              px: { xs: 3, sm: 3.5, md: 4 },
+              py: { xs: 3, sm: 3.5, md: 4 },
+            },
           },
         }}
       >
