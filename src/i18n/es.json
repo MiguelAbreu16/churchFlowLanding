@@ -1,12 +1,15 @@
 {
   "nav": {
+    "tour": "Recorrido",
     "modules": "Módulos",
     "pricing": "Planes",
     "contact": "Contacto",
-    "login": "Iniciar Sesión",
+    "login": "Iniciar sesión",
     "startTrial": "Crear cuenta",
     "freeTrial": "Solicitar prueba",
-    "demos": "Demos"
+    "demos": "Demos",
+    "howItWorks": "Cómo funciona",
+    "faq": "FAQ"
   },
   "hero": {
     "badge": "Del parqueo al discipulado, en una sola casa",

@@ -1,12 +1,15 @@
 {
   "nav": {
+    "tour": "Parcou",
     "modules": "Modil",
     "pricing": "Pri",
     "contact": "Kontak",
     "login": "Konekte",
     "startTrial": "Kreye kont",
     "freeTrial": "Mande ese",
-    "demos": "Demo"
+    "demos": "Demo",
+    "howItWorks": "Kijan li mache",
+    "faq": "FAQ"
   },
   "hero": {
     "badge": "Soti nan pakin rive nan disip, nan yon sèl kay",

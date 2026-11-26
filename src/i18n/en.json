@@ -1,12 +1,15 @@
 {
   "nav": {
+    "tour": "Tour",
     "modules": "Modules",
     "pricing": "Pricing",
     "contact": "Contact",
     "login": "Log in",
     "startTrial": "Create account",
     "freeTrial": "Request trial",
-    "demos": "Demos"
+    "demos": "Demos",
+    "howItWorks": "How it works",
+    "faq": "FAQ"
   },
   "hero": {
     "badge": "From the parking lot to discipleship, in one house",

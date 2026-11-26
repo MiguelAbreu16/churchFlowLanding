@@ -1,12 +1,15 @@
 {
   "nav": {
+    "tour": "Parcours",
     "modules": "Modules",
     "pricing": "Tarifs",
     "contact": "Contact",
     "login": "Connexion",
     "startTrial": "Creer un compte",
     "freeTrial": "Demander un essai",
-    "demos": "Démos"
+    "demos": "Démos",
+    "howItWorks": "Comment ça marche",
+    "faq": "FAQ"
   },
   "hero": {
     "badge": "Du parking au discipulat, dans une seule maison",
