@@ -8,7 +8,7 @@ import {
   IconButton,
   Drawer,
   List,
-  ListItem,
+  ListItemButton,
   ListItemText,
   Stack,
   alpha,
@@ -16,10 +16,11 @@ import {
 } from "@mui/material";
 import MenuIcon from "@mui/icons-material/Menu";
 import CloseIcon from "@mui/icons-material/Close";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import LangToggle from "./LangToggle";
 import LogoMark from "./LogoMark";
+import { goToSection } from "./scrollToSection";
 
 const APP_URL = import.meta.env.VITE_APP_URL || "http://localhost:5173";
 
@@ -28,15 +29,16 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const theme = useTheme();
   const navigate = useNavigate();
+  const location = useLocation();
   const { t } = useTranslation();
 
   const NAV_LINKS = [
-    { label: t("nav.tour"), to: "/#recorrido" },
-    { label: t("nav.demos"), to: "/#live-demos" },
-    { label: t("nav.modules"), to: "/#modules" },
-    { label: t("nav.howItWorks"), to: "/#how-it-works" },
+    { label: t("nav.tour"), sectionId: "recorrido" },
+    { label: t("nav.demos"), sectionId: "live-demos" },
+    { label: t("nav.modules"), sectionId: "modules" },
+    { label: t("nav.howItWorks"), sectionId: "how-it-works" },
     { label: t("nav.pricing"), to: "/pricing" },
-    { label: t("nav.faq"), to: "/#faq" },
+    { label: t("nav.faq"), sectionId: "faq" },
     { label: t("nav.contact"), to: "/contacto" },
   ];
 
@@ -47,6 +49,15 @@ export default function Navbar() {
   }, []);
 
   const loginUrl = `${APP_URL}/login`;
+
+  const handleNav = (link) => {
+    setMobileOpen(false);
+    if (link.sectionId) {
+      goToSection(navigate, location.pathname, link.sectionId);
+      return;
+    }
+    if (link.to) navigate(link.to);
+  };
 
   return (
     <AppBar
@@ -104,12 +115,12 @@ export default function Navbar() {
           >
             <Stack
               direction="row"
-              spacing={0.5}
+              spacing={0.25}
               alignItems="center"
               sx={{
                 flexWrap: "nowrap",
-                px: 1.5,
-                py: 0.75,
+                px: 1.25,
+                py: 0.5,
                 borderRadius: 999,
                 bgcolor: alpha(theme.palette.primary.main, 0.04),
                 border: `1px solid ${alpha(theme.palette.primary.main, 0.08)}`,
@@ -117,17 +128,22 @@ export default function Navbar() {
             >
               {NAV_LINKS.map((link) => (
                 <Box
-                  key={link.to}
-                  component={Link}
-                  to={link.to}
+                  key={link.sectionId || link.to}
+                  component="button"
+                  type="button"
+                  onClick={() => handleNav(link)}
                   sx={{
+                    appearance: "none",
+                    border: 0,
+                    background: "transparent",
+                    cursor: "pointer",
+                    fontFamily: "inherit",
                     color: "#475569",
-                    textDecoration: "none",
                     fontWeight: 600,
                     fontSize: "0.875rem",
                     whiteSpace: "nowrap",
-                    px: 1.5,
-                    py: 1,
+                    px: 1.75,
+                    py: 1.1,
                     borderRadius: 999,
                     transition: "background-color 0.15s, color 0.15s",
                     "&:hover": {
@@ -239,10 +255,11 @@ export default function Navbar() {
         onClose={() => setMobileOpen(false)}
         PaperProps={{
           sx: {
-            width: "100%",
-            maxWidth: 340,
+            width: { xs: "100%", sm: 440 },
+            maxWidth: "100%",
             bgcolor: "#fff",
-            p: 3.5,
+            px: { xs: 3, sm: 4 },
+            py: { xs: 3, sm: 4 },
           },
         }}
       >
@@ -251,7 +268,8 @@ export default function Navbar() {
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
-            mb: 3,
+            mb: 3.5,
+            gap: 2,
           }}
         >
           <LogoMark size={44} markSize={38} showLabel />
@@ -260,6 +278,9 @@ export default function Navbar() {
             sx={{
               border: `1px solid ${theme.palette.divider}`,
               borderRadius: 2,
+              width: 44,
+              height: 44,
+              flexShrink: 0,
             }}
           >
             <CloseIcon />
@@ -267,22 +288,18 @@ export default function Navbar() {
         </Box>
         <List
           disablePadding
-          sx={{ display: "flex", flexDirection: "column", gap: 0.75 }}
+          sx={{ display: "flex", flexDirection: "column", gap: 1 }}
         >
           {NAV_LINKS.map((link) => (
-            <ListItem
-              key={link.to}
-              component={Link}
-              to={link.to}
-              onClick={() => setMobileOpen(false)}
+            <ListItemButton
+              key={link.sectionId || link.to}
+              onClick={() => handleNav(link)}
               sx={{
-                height: 48,
-                minHeight: 48,
-                px: 2,
-                borderRadius: 2,
+                minHeight: 52,
+                px: 2.25,
+                py: 1.5,
+                borderRadius: 2.5,
                 color: "text.primary",
-                textDecoration: "none",
-                "&:hover": { bgcolor: "action.hover" },
               }}
             >
               <ListItemText
@@ -291,24 +308,25 @@ export default function Navbar() {
                   primary: {
                     sx: {
                       fontWeight: 600,
-                      fontSize: "0.95rem",
-                      lineHeight: 1.2,
+                      fontSize: "1.05rem",
+                      lineHeight: 1.3,
                     },
                   },
                 }}
               />
-            </ListItem>
+            </ListItemButton>
           ))}
           <Box
             sx={{
               display: { xs: "none", md: "block", lg: "none" },
               mt: 1.5,
               mb: 0.5,
+              px: 0.5,
             }}
           >
             <LangToggle />
           </Box>
-          <Stack spacing={1.25} sx={{ mt: 2.5 }}>
+          <Stack spacing={1.5} sx={{ mt: 3 }}>
             <Button
               fullWidth
               variant="contained"
@@ -316,7 +334,13 @@ export default function Navbar() {
                 setMobileOpen(false);
                 navigate("/register");
               }}
-              sx={{ height: 48, minHeight: 48, borderRadius: 2, fontWeight: 700 }}
+              sx={{
+                height: 52,
+                minHeight: 52,
+                borderRadius: 2.5,
+                fontWeight: 700,
+                fontSize: "1rem",
+              }}
             >
               {t("nav.freeTrial")}
             </Button>
@@ -327,12 +351,13 @@ export default function Navbar() {
                 window.location.href = loginUrl;
               }}
               sx={{
-                height: 48,
-                minHeight: 48,
-                borderRadius: 2,
+                height: 52,
+                minHeight: 52,
+                borderRadius: 2.5,
                 color: "text.primary",
                 borderColor: "divider",
                 fontWeight: 600,
+                fontSize: "1rem",
               }}
             >
               {t("nav.login")}

@@ -73,6 +73,7 @@ canvas {
 
 .section {
   padding: 96px 0;
+  scroll-margin-top: 96px;
 }
 
 @media (max-width: 600px) {
