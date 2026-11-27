@@ -1,15 +1,14 @@
 import { Box, Button, Container, Grid, Stack, Typography } from "@mui/material";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import PricingCard from "../pricing/PricingCard";
 import PricingComparisonTable from "./PricingComparisonTable";
 import { usePlans } from "../../hooks/usePlans";
-import { useHomeStart } from "./HomeStartProvider";
 
 export default function PricingSection({ showComparison = true }) {
+  const navigate = useNavigate();
   const { t } = useTranslation();
   const plans = usePlans();
-  const { openStart } = useHomeStart();
 
   return (
     <Box id="pricing" className="section" sx={{ bgcolor: "background.default" }}>
@@ -50,14 +49,14 @@ export default function PricingSection({ showComparison = true }) {
                     <Button
                       fullWidth
                       variant={plan.popular ? "contained" : "outlined"}
-                      onClick={() => openStart({ mode: "pay", planId: plan.id })}
+                      onClick={() => navigate(`/register?plan=${plan.id}`)}
                     >
                       {t("pricing.payWithPaypal")}
                     </Button>
                     <Button
                       fullWidth
                       variant="text"
-                      onClick={() => openStart({ mode: "trial", planId: plan.id })}
+                      onClick={() => navigate(`/register?plan=${plan.id}`)}
                     >
                       {t("nav.freeTrial")}
                     </Button>

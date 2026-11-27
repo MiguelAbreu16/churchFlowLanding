@@ -118,8 +118,8 @@ export default function StepPlanPayment({
         Elige tu plan
       </Typography>
       <Typography color="text.secondary" sx={{ mb: 2 }}>
-        Crea tu cuenta gratis. Puedes pagar con PayPal ahora para acceder de
-        inmediato, o solicitar una prueba escribiendo a {TRIAL_CONTACT_EMAIL}.
+        Elige el plan. Puedes pagar con PayPal para entrar de inmediato, o
+        solicitar una prueba.
       </Typography>
 
       <ToggleButtonGroup
@@ -199,7 +199,7 @@ export default function StepPlanPayment({
           <Box sx={{ textAlign: "center" }}>
             <Lock sx={{ fontSize: 28, color: "text.disabled", mb: 0.5 }} />
             <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
-              Opcional: paga con PayPal ahora y accede de inmediato.
+              O paga con PayPal y el acceso queda activo al confirmar.
             </Typography>
             {!HAS_PAYPAL_CLIENT && (
               <Alert severity="info" sx={{ mb: 2, textAlign: "left" }}>
@@ -238,8 +238,8 @@ export default function StepPlanPayment({
       ) : (
         <Box sx={{ mb: 3, minHeight: 120 }}>
           <Alert severity="success" sx={{ mb: 2 }}>
-            Cuenta creada. Confirma el pago con PayPal para activar el acceso
-            de inmediato, o continúa sin pagar y solicita una prueba después.
+            Cuenta creada. Confirma el pago con PayPal, o solicita la prueba si
+            prefieres no pagar ahora.
           </Alert>
           {paypalPlanId && HAS_PAYPAL_CLIENT ? (
             <PayPalButtons

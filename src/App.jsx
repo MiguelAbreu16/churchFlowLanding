@@ -9,13 +9,12 @@ import TermsPage from "./pages/TermsPage";
 import PrivacyPage from "./pages/PrivacyPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import ContactPage from "./pages/ContactPage";
-import HomeStartProvider from "./components/home/HomeStartProvider";
 
 export default function App() {
   useLandingVisitTracker();
 
   return (
-    <HomeStartProvider>
+    <>
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
@@ -27,6 +26,6 @@ export default function App() {
         <Route path="/contacto" element={<ContactPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
-    </HomeStartProvider>
+    </>
   );
 }

@@ -486,7 +486,7 @@
     "items": {
       "trial": {
         "q": "¿Cómo solicito una prueba gratis?",
-        "a": "En la página principal pulsa Solicitar prueba, deja el nombre de la iglesia, tu correo y una contraseña. Enviamos la solicitud en ese mismo paso. Si la aprobamos, te damos acceso por los días acordados."
+        "a": "Entra al registro, elige tu plan y pulsa Solicitar prueba. Si prefieres pagar, usa PayPal en ese mismo formulario. Si aprobamos la prueba, te damos acceso por los días acordados."
       },
       "paypal": {
         "q": "¿Cómo pago?",

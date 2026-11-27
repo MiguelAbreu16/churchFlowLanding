@@ -21,7 +21,6 @@ import { useTranslation } from "react-i18next";
 import LangToggle from "./LangToggle";
 import LogoMark from "./LogoMark";
 import { goToSection } from "./scrollToSection";
-import { useHomeStart } from "../home/HomeStartProvider";
 
 const APP_URL = import.meta.env.VITE_APP_URL || "http://localhost:5173";
 
@@ -32,7 +31,6 @@ export default function Navbar() {
   const navigate = useNavigate();
   const location = useLocation();
   const { t } = useTranslation();
-  const { openStart } = useHomeStart();
 
   const NAV_LINKS = [
     { label: t("nav.tour"), sectionId: "recorrido" },
@@ -196,7 +194,7 @@ export default function Navbar() {
             <Button
               variant="contained"
               color="primary"
-              onClick={() => openStart({ mode: "trial", planId: "pro" })}
+              onClick={() => navigate("/register")}
               sx={{
                 height: 42,
                 minHeight: 42,
@@ -209,7 +207,7 @@ export default function Navbar() {
                 "&:hover": { boxShadow: "none" },
               }}
             >
-              {t("nav.freeTrial")}
+              {t("nav.startTrial")}
             </Button>
             <IconButton
               sx={{
@@ -348,7 +346,7 @@ export default function Navbar() {
               variant="contained"
               onClick={() => {
                 setMobileOpen(false);
-                openStart({ mode: "trial", planId: "pro" });
+                navigate("/register");
               }}
               sx={{
                 height: 52,
