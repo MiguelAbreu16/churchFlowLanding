@@ -26,7 +26,7 @@ export default function PrivacyPage() {
       </p>
       <p>
         Para ejercer derechos de acceso, rectificación o eliminación respecto de
-        tu cuenta de administrador, escríbenos a soporte@kahalzerem.com. Las
+        tu cuenta de administrador, escríbenos a kahalzerem@gmail.com. Las
         solicitudes sobre datos de congregantes deben dirigirse primero a tu
         iglesia.
       </p>
