@@ -3,11 +3,13 @@ import ArrowForward from "@mui/icons-material/ArrowForward";
 import Email from "@mui/icons-material/Email";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { useHomeStart } from "./HomeStartProvider";
 
 export default function CTABanner() {
   const theme = useTheme();
   const navigate = useNavigate();
   const { t } = useTranslation();
+  const { openStart } = useHomeStart();
 
   return (
     <Box className="section" sx={{ bgcolor: "#fff" }}>
@@ -65,7 +67,7 @@ export default function CTABanner() {
                 },
               }}
               endIcon={<ArrowForward />}
-              onClick={() => navigate("/register")}
+              onClick={() => openStart({ mode: "trial", planId: "pro" })}
             >
               {t("cta.start")}
             </Button>

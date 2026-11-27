@@ -1,5 +1,22 @@
 import { gql } from "@apollo/client";
 
+export const PAYPAL_PUBLIC_CONFIG = gql`
+  query PayPalPublicConfig {
+    paypalPublicConfig {
+      clientId
+    }
+  }
+`;
+
+export const REQUEST_TRIAL_ACCESS = gql`
+  mutation RequestTrialAccess($message: String) {
+    requestTrialAccess(message: $message) {
+      id
+      status
+    }
+  }
+`;
+
 export const PLAN_CATALOG = gql`
   query PlanCatalog {
     planCatalog {

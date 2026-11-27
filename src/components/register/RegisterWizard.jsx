@@ -4,6 +4,7 @@ import {
   REGISTER_CHURCH,
   ATTACH_PAYPAL,
   PLAN_CATALOG,
+  REQUEST_TRIAL_ACCESS,
 } from "../../graphql/operations";
 import { CURRENT_TERMS_VERSION } from "../../constants/legal";
 import StepChurchInfo from "./StepChurchInfo";
@@ -75,6 +76,8 @@ export default function RegisterWizard() {
       },
     },
   );
+
+  const [requestTrial] = useMutation(REQUEST_TRIAL_ACCESS);
 
   const [attachPayPal, { loading: attaching }] = useMutation(ATTACH_PAYPAL, {
     onCompleted: ({ attachPayPalSubscription: payload }) => {
@@ -166,7 +169,22 @@ export default function RegisterWizard() {
 
   const handleStartTrial = async () => {
     const session = await handlePrepareAccount();
-    navigateToSuccess(session);
+    try {
+      await requestTrial({ variables: { message: "" } });
+    } catch (err) {
+      const message = err?.message || "";
+      if (!message.includes("pendiente") && !message.includes("prueba activa")) {
+        setErrors({ submit: message || "No se pudo enviar la solicitud de prueba." });
+        return;
+      }
+    }
+    const code =
+      sessionStorage.getItem("cf_exchange") ||
+      session?.exchangeCode ||
+      authSession?.exchangeCode;
+    navigate(
+      `/success?plan=${form.plan}&trial=1${code ? `&code=${code}` : ""}`,
+    );
   };
 
   const handlePayPalApprove = async (subscriptionId) => {

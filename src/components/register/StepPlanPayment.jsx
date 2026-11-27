@@ -19,10 +19,8 @@ import Lock from "@mui/icons-material/Lock";
 import RocketLaunch from "@mui/icons-material/RocketLaunch";
 import { mergeCatalog } from "../../constants/plans";
 import PricingCard from "../pricing/PricingCard";
+import { usePayPalPublicClient } from "../../hooks/usePayPalPublicClient";
 
-const PAYPAL_CLIENT_ID = (import.meta.env.VITE_PAYPAL_CLIENT_ID || "").trim();
-const HAS_PAYPAL_CLIENT =
-  Boolean(PAYPAL_CLIENT_ID) && PAYPAL_CLIENT_ID !== "test";
 const TRIAL_CONTACT_EMAIL = "KahalZerem@gmail.com";
 
 function resolvePaypalPlanId(catalogEntry, billingCycle) {
@@ -51,6 +49,9 @@ export default function StepPlanPayment({
   onPayPalApprove,
   loading,
 }) {
+  const paypalClient = usePayPalPublicClient();
+  const HAS_PAYPAL_CLIENT = paypalClient.ready;
+  const PAYPAL_CLIENT_ID = paypalClient.clientId;
   const [readyForPayPal, setReadyForPayPal] = useState(false);
   const [preparing, setPreparing] = useState(false);
   const [creatingAccount, setCreatingAccount] = useState(false);
@@ -186,7 +187,7 @@ export default function StepPlanPayment({
             }
             sx={{ py: 1.5, fontWeight: 800 }}
           >
-            {creatingAccount ? "Creando cuenta…" : "Crear cuenta"}
+            {creatingAccount ? "Enviando solicitud…" : "Solicitar prueba"}
           </Button>
 
           <Divider>

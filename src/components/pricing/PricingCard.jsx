@@ -15,7 +15,7 @@ import ArrowForward from "@mui/icons-material/ArrowForward";
 import { useTranslation } from "react-i18next";
 import { planFeatures } from "../../constants/plans";
 
-export default function PricingCard({ plan, onSelect, selected = false }) {
+export default function PricingCard({ plan, onSelect, selected = false, actions = null }) {
   const theme = useTheme();
   const { t } = useTranslation();
 
@@ -149,7 +149,8 @@ export default function PricingCard({ plan, onSelect, selected = false }) {
         ))}
       </List>
 
-      {onSelect && (
+      {actions}
+      {onSelect && !actions && (
         <Button
           fullWidth
           variant={isPrimary ? "contained" : "outlined"}

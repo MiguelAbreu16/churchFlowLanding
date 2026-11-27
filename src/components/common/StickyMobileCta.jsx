@@ -1,15 +1,16 @@
 import { Box, Button, Stack, useMediaQuery, useTheme } from "@mui/material";
 import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useState } from "react";
-import { useNavigate, useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
+import { useHomeStart } from "../home/HomeStartProvider";
 import { useTranslation } from "react-i18next";
 import RocketLaunch from "@mui/icons-material/RocketLaunch";
 
 export default function StickyMobileCta() {
   const theme = useTheme();
   const isMobile = useMediaQuery(theme.breakpoints.down("md"));
-  const navigate = useNavigate();
   const location = useLocation();
+  const { openStart } = useHomeStart();
   const { t } = useTranslation();
   const [visible, setVisible] = useState(false);
 
@@ -52,7 +53,7 @@ export default function StickyMobileCta() {
               variant="contained"
               size="large"
               startIcon={<RocketLaunch />}
-              onClick={() => navigate("/register")}
+              onClick={() => openStart({ mode: "trial", planId: "pro" })}
               sx={{ fontWeight: 800, py: 1.4 }}
             >
               {t("sticky.cta")}

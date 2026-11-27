@@ -394,6 +394,7 @@
     "compareTitle": "Comparación de planes",
     "contactCustom": "¿Necesitas algo a medida?",
     "contactLink": "Contáctanos para un presupuesto personalizado",
+    "payWithPaypal": "Pagar con PayPal",
     "pageEyebrow": "Precios transparentes",
     "pageTitle": "Sin sorpresas.",
     "pageTitleHighlight": "Sin letra pequeña.",
@@ -485,7 +486,7 @@
     "items": {
       "trial": {
         "q": "¿Cómo solicito una prueba gratis?",
-        "a": "Crea tu cuenta y solicita la prueba desde la app, o escribe a KahalZerem@gmail.com. Si la aprobamos, te damos acceso por el número de días acordado."
+        "a": "En la página principal pulsa Solicitar prueba, deja el nombre de la iglesia, tu correo y una contraseña. Enviamos la solicitud en ese mismo paso. Si la aprobamos, te damos acceso por los días acordados."
       },
       "paypal": {
         "q": "¿Cómo pago?",

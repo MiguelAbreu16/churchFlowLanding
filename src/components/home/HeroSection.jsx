@@ -13,8 +13,8 @@ import ArrowForward from "@mui/icons-material/ArrowForward";
 import Visibility from "@mui/icons-material/Visibility";
 import CheckCircleOutlined from "@mui/icons-material/CheckCircleOutlined";
 import { motion } from "framer-motion";
-import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { useHomeStart } from "./HomeStartProvider";
 import LogoMark from "../common/LogoMark";
 import SeatMapDemo from "./SeatMapDemo";
 
@@ -22,8 +22,8 @@ const TRUST_KEYS = ["trust1", "trust2", "trust3"];
 
 export default function HeroSection() {
   const theme = useTheme();
-  const navigate = useNavigate();
   const { t } = useTranslation();
+  const { openStart } = useHomeStart();
 
   const scrollToTour = () => {
     document
@@ -125,11 +125,18 @@ export default function HeroSection() {
                 <Button
                   variant="contained"
                   color="primary"
-                  onClick={() => navigate("/register")}
+                  onClick={() => openStart({ mode: "trial", planId: "pro" })}
                   endIcon={<ArrowForward />}
                   sx={{ px: 3, fontWeight: 800 }}
                 >
-                  {t("hero.ctaTrial")}
+                  {t("nav.freeTrial")}
+                </Button>
+                <Button
+                  variant="outlined"
+                  onClick={() => openStart({ mode: "pay", planId: "pro" })}
+                  sx={{ px: 3, fontWeight: 800 }}
+                >
+                  {t("pricing.payWithPaypal")}
                 </Button>
                 <Button
                   variant="outlined"

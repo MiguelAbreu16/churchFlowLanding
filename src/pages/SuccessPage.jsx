@@ -11,6 +11,7 @@ export default function SuccessPage() {
   const [params] = useSearchParams();
   const plan = params.get("plan") || "pro";
   const code = params.get("code");
+  const trialRequested = params.get("trial") === "1";
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -52,11 +53,9 @@ export default function SuccessPage() {
               ¡Cuenta creada!
             </Typography>
             <Typography color="text.secondary" sx={{ mb: 4 }}>
-              Plan <strong>{plan}</strong> listo. Si pagaste con PayPal, ya
-              tienes acceso. Si no, puedes solicitar una prueba gratis desde la
-              app o escribiendo a{" "}
-              <strong>KahalZerem@gmail.com</strong>. Revisa tu correo para
-              verificar tu cuenta.
+              {trialRequested
+                ? "Recibimos tu solicitud de prueba. Te avisaremos cuando la aprobemos. Revisa tu correo para verificar la cuenta."
+                : `Plan ${plan} listo. Si pagaste con PayPal, ya tienes acceso. Revisa tu correo para verificar tu cuenta.`}
             </Typography>
             <Button
               variant="contained"
