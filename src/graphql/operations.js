@@ -96,8 +96,12 @@ export const ATTACH_PAYPAL = gql`
 `;
 
 export const TRACK_LANDING_VISIT = gql`
-  mutation TrackLandingVisit {
-    trackLandingVisit
+  mutation TrackLandingVisit(
+    $referrer: String
+    $path: String
+    $userAgent: String
+  ) {
+    trackLandingVisit(referrer: $referrer, path: $path, userAgent: $userAgent)
   }
 `;
 

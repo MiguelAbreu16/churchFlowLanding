@@ -38,8 +38,20 @@ function sendDurationBeacon(durationMs) {
   }
 }
 
+function collectVisitMeta() {
+  if (typeof window === "undefined") {
+    return { referrer: null, path: "/", userAgent: null };
+  }
+  return {
+    referrer: document.referrer || null,
+    path: window.location.pathname || "/",
+    userAgent: typeof navigator !== "undefined" ? navigator.userAgent : null,
+  };
+}
+
 /**
  * Counts one anonymous landing session per browser tab and reports dwell time.
+ * Also sends referrer/UA so the backoffice can attribute traffic without UTMs.
  */
 export default function useLandingVisitTracker() {
   const [trackVisit] = useMutation(TRACK_LANDING_VISIT);
@@ -55,7 +67,7 @@ export default function useLandingVisitTracker() {
     if (!startedAt) {
       startedAt = Date.now();
       sessionStorage.setItem(SESSION_KEY, String(startedAt));
-      trackVisit().catch(() => {});
+      trackVisit({ variables: collectVisitMeta() }).catch(() => {});
     }
 
     const finish = () => {
