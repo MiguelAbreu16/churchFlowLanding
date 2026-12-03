@@ -46,7 +46,7 @@ export default function AiPlansSection() {
           >
             Compra créditos fijos,
             <br />
-            úsalos cuando quieras
+            úsalos dentro de 12 meses
           </Typography>
           <Typography
             sx={{
@@ -56,8 +56,9 @@ export default function AiPlansSection() {
               fontSize: "1.05rem",
             }}
           >
-            Sin suscripción mensual de IA. Pagas un pack, el saldo se guarda y
-            solo baja cuando usas Church AI o Media AI.
+            Sin suscripción mensual de IA. Pagas un pack; el saldo baja solo
+            cuando usas Church AI o Media AI y tiene vigencia de 12 meses desde
+            la compra.
           </Typography>
         </Box>
 
@@ -101,7 +102,7 @@ export default function AiPlansSection() {
                   <Typography color="text.secondary">pago único</Typography>
                 </Stack>
                 <Typography variant="body2" color="text.secondary" mb={2}>
-                  Se guarda hasta gastarlo
+                  Válidos por 12 meses
                 </Typography>
                 <Typography variant="body2" mb={2} sx={{ flexGrow: 0 }}>
                   {pack.description}

@@ -1,10 +1,10 @@
-/** Mirror of backend AI credit packs — fixed top-ups (never expire). */
+/** Mirror of backend AI credit packs — fixed top-ups (12-month validity). */
 export const AI_CREDIT_PACKS = [
   {
     id: "credit_10",
     usd: 10,
     description: "Para probar Church AI en el equipo.",
-    highlights: ["Church AI chat", "Confirmaciones humanas", "Sin vencimiento"],
+    highlights: ["Church AI chat", "Confirmaciones humanas", "Vigencia 12 meses"],
   },
   {
     id: "credit_25",
@@ -15,7 +15,7 @@ export const AI_CREDIT_PACKS = [
       "Church AI + skills",
       "Planes de evento",
       "Media AI (clips)",
-      "Sin vencimiento",
+      "Vigencia 12 meses",
     ],
   },
   {
@@ -26,7 +26,7 @@ export const AI_CREDIT_PACKS = [
       "Mayor saldo",
       "Church AI + Media AI",
       "Sin pago mensual",
-      "Sin vencimiento",
+      "Vigencia 12 meses",
     ],
   },
 ];
