@@ -2,6 +2,7 @@ import { Box, Container, Typography } from "@mui/material";
 import { useTranslation } from "react-i18next";
 import Navbar from "../components/common/Navbar";
 import Footer from "../components/common/Footer";
+import SeoHead from "../components/common/SeoHead";
 import PricingSection from "../components/home/PricingSection";
 
 export default function PricingPage() {
@@ -9,6 +10,11 @@ export default function PricingPage() {
 
   return (
     <>
+      <SeoHead
+        title={t("seo.pricing.title")}
+        description={t("seo.pricing.description")}
+        path="/pricing"
+      />
       <Navbar />
       <Box
         sx={{

@@ -2,6 +2,9 @@
   "nav": {
     "tour": "Parcou",
     "modules": "Modil",
+    "features": "Fonksyon",
+    "docs": "Gid",
+    "compare": "Konpare",
     "pricing": "Pri",
     "contact": "Kontak",
     "login": "Konekte",
@@ -11,11 +14,21 @@
     "howItWorks": "Kijan li mache",
     "faq": "FAQ"
   },
+  "seo": {
+    "home": {
+      "title": "Kahal Zerem — Sistèm operasyon legliz la",
+      "description": "Soti nan sèvis an dirèk rive nan swen pastoral, ministè, evènman ak finans — ak QR, wòl klè ak zouti pou chak sèvitè."
+    },
+    "pricing": {
+      "title": "Plan ak pri",
+      "description": "Plan Semilla, Crecimiento ak Reino. Media Studio ak kredi IA."
+    }
+  },
   "hero": {
-    "badge": "Soti nan pakin rive nan disip, nan yon sèl kay",
-    "title": "Antre nan tanp lan",
-    "titleHighlight": "epi wè sa li kouvri",
-    "subtitle": "Kahal Zerem akonpaye dimanch lan ak sa ki vin apre : pòt la ak QR, moun yo, selil yo, bidjè yon gwo evènman, ak ofrann lan.",
+    "badge": "Sistèm operasyon legliz la",
+    "title": "Administre legliz la",
+    "titleHighlight": "nèt nèt",
+    "subtitle": "Sèvis an dirèk, QR, moun, ministè ak tour, evènman ak bidjè, finans ak swen pastoral — ak wòl klè pou chak sèvitè. Lòt modil yo, sèlman si ou bezwen yo.",
     "ctaTrial": "Kreye kont",
     "ctaProduct": "Wè pwodwi a",
     "trust1": "Ese sou demann",
@@ -422,7 +435,8 @@
       "marketplace": "Marketplace",
       "kids": "Legliz timoun",
       "camps": "Kan",
-      "network": "Rezo apostolik / Sit"
+      "network": "Rezo apostolik / Sit",
+      "mediaStudio": "Media Studio (clip sèmòn)"
     },
     "features": {
       "members": "Jiska {{n}} manm",
@@ -480,6 +494,10 @@
       "limits": {
         "q": "Kisa k ap pase si m rive nan limit plan mwen?",
         "a": "Anyen pa efase. Ou jis pa ka ajoute plis manm, itilizatè, plan sal oswa asistan jiskaske ou amelyore plan ou. Semans: 500 manm ak 10 itilizatè; Kwasans: 2,000 manm ak 20 itilizatè; Wayòm: 10,000 manm."
+      },
+      "mediaStudio": {
+        "q": "Kisa Media Studio ye?",
+        "a": "Estidyo clip sèmòn nan Plan Reino: transkripsyon, koreksyon ak IA, epi ekspòte pou rezo. Menm bous kredi IA; legliz la pa kole kle API."
       }
     }
   },
@@ -492,7 +510,7 @@
     "contact": "Kontakte lavant"
   },
   "footer": {
-    "tagline": "Kay legliz la: pòt, moun, selil, gwo evènman ak ofrann nan yon sèl kote.",
+    "tagline": "Sistèm operasyon legliz la: sèvis, moun, ministè, evènman ak finans nan yon sèl kote.",
     "product": "Pwodwi",
     "company": "Konpayi",
     "modules": "Modil",

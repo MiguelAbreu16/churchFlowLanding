@@ -2,6 +2,9 @@
   "nav": {
     "tour": "Recorrido",
     "modules": "Módulos",
+    "features": "Funciones",
+    "docs": "Guía",
+    "compare": "Comparar",
     "pricing": "Planes",
     "contact": "Contacto",
     "login": "Iniciar sesión",
@@ -11,11 +14,21 @@
     "howItWorks": "Cómo funciona",
     "faq": "FAQ"
   },
+  "seo": {
+    "home": {
+      "title": "Kahal Zerem — Sistema operativo de la iglesia",
+      "description": "Del culto en vivo al cuidado pastoral, ministerios, eventos y finanzas — con QR, roles claros y herramientas para cada servidor. Módulos opcionales según tu plan."
+    },
+    "pricing": {
+      "title": "Planes y precios",
+      "description": "Planes Semilla, Crecimiento y Reino. Media Studio e IA con créditos. Elige lo que tu iglesia necesita."
+    }
+  },
   "hero": {
-    "badge": "Del parqueo al discipulado, en una sola casa",
-    "title": "Entra al templo",
-    "titleHighlight": "y mira lo que cubre",
-    "subtitle": "Kahal Zerem acompaña el domingo y lo que sigue: la puerta con QR, las personas, las células, el presupuesto de un evento grande y la ofrenda.",
+    "badge": "El sistema operativo de la iglesia",
+    "title": "Administra la iglesia",
+    "titleHighlight": "de punta a punta",
+    "subtitle": "Culto en vivo, QR, personas, ministerios con turnos, eventos con presupuesto, finanzas y cuidado pastoral — con roles claros para cada servidor. Los demás módulos, solo si los necesitas.",
     "ctaTrial": "Crear cuenta",
     "ctaProduct": "Ver el producto",
     "trust1": "Prueba bajo solicitud",
@@ -465,7 +478,8 @@
       "marketplace": "Marketplace",
       "kids": "Iglesia de niños",
       "camps": "Campamentos",
-      "network": "Red apostólica / Sedes"
+      "network": "Red apostólica / Sedes",
+      "mediaStudio": "Media Studio (clips de sermón)"
     },
     "features": {
       "members": "Hasta {{n}} miembros",
@@ -504,9 +518,13 @@
         "q": "¿Puedo cancelar cuando quiera?",
         "a": "Sí, sin penalización. Tu acceso continúa hasta el fin del período pagado."
       },
+      "mediaStudio": {
+        "q": "¿Qué es Media Studio?",
+        "a": "Es el estudio de clips de sermón incluido en Plan Reino: transcripción, edición asistida por IA y export listo para redes. Usa el mismo monedero de créditos de IA de la plataforma; tu iglesia no pega API keys."
+      },
       "reino": {
         "q": "¿Qué incluye Plan Reino?",
-        "a": "Todos los módulos (incluidos Niños, Campamentos, Marketplace y la red multisede Apóstol), hasta 10,000 miembros, usuarios y ujieres ilimitados, hasta 50 planos de 10,000 asientos, 20% de descuento por campus y soporte prioritario."
+        "a": "Todo lo de Crecimiento, más Niños, Campamentos, Marketplace, red multisede Apóstol y Media Studio; hasta 10,000 miembros, usuarios y ujieres ilimitados, hasta 50 planos de 10,000 asientos, 20% de descuento por campus y soporte prioritario. Módulos como células o campamentos se activan solo si tu iglesia los usa."
       },
       "apostol": {
         "q": "¿Qué es Apóstol / Multisede?",
@@ -535,7 +553,7 @@
     "contact": "Contactar ventas"
   },
   "footer": {
-    "tagline": "La casa de la iglesia: puerta, personas, células, evento grande y ofrenda en un solo lugar.",
+    "tagline": "El sistema operativo de la iglesia: culto, personas, ministerios, eventos y finanzas en un solo lugar.",
     "product": "Producto",
     "company": "Compañía",
     "modules": "Módulos",
@@ -546,6 +564,180 @@
     "contact": "Contacto",
     "rights": "Todos los derechos reservados.",
     "madeFor": "Hecho para la Iglesia global."
+  },
+  "featuresPages": {
+    "eyebrow": "Núcleo del producto",
+    "indexTitle": "Administra la iglesia de punta a punta",
+    "indexDescription": "Núcleo operativo: culto en vivo, QR, personas, ministerios con turnos, eventos, finanzas e IA. Otros módulos (células, campamentos, niños) están disponibles según el plan, solo si los necesitas.",
+    "ctaRegister": "Crear cuenta",
+    "ctaPricing": "Ver planes",
+    "ctaDocs": "Leer la guía",
+    "moreTitle": "Más del núcleo",
+    "items": {
+      "liveService": {
+        "title": "Servicio en vivo",
+        "description": "Mapa de asientos, Pulse, terminal de ujieres e incidentes en tiempo real.",
+        "body": "El domingo no es un formulario: es un comando en vivo. Ves el santuario, avisas un incidente y cierras el servicio sin perder el pasillo.",
+        "points": [
+          "Mapa de asientos y planos del templo",
+          "Pulse como centro de mando del culto",
+          "Terminal para ujieres en tablet",
+          "Parqueo e incidentes en el mismo flujo"
+        ]
+      },
+      "qrHub": {
+        "title": "Hub de QR",
+        "description": "Un fabric de códigos para registro, turnos, pantallas y más.",
+        "body": "Un hub para crear y regenerar códigos. La misma puerta digital abre inscripción, turno, pantalla del templo u otras rutas públicas — sin apps separadas por cada flujo.",
+        "points": [
+          "Constructor de páginas QR",
+          "Tokens regenerables por propósito",
+          "Registro público híbrido",
+          "Enlaces que la gente abre sin cuenta"
+        ]
+      },
+      "people": {
+        "title": "Personas y cuidado",
+        "description": "Directorio, visitas, nuevos creyentes, ministerios y turnos.",
+        "body": "Quien entra no se pierde en un Excel. Visitas, miembros, ministerios y turnos viven en el mismo cuidado de personas.",
+        "points": [
+          "Directorio y perfiles",
+          "Pipeline de visitas y nuevos creyentes",
+          "Ministerios y turnos",
+          "Roles y permisos por equipo"
+        ]
+      },
+      "events": {
+        "title": "Eventos y acceso",
+        "description": "Catálogo, boletos, check-in y planes de evento grande.",
+        "body": "Desde un culto especial hasta un evento con presupuesto: reserva, boleto y puerta en el mismo sistema.",
+        "points": [
+          "Eventos y boletos",
+          "Check-in en puerta",
+          "Planes y presupuesto de eventos grandes",
+          "Acceso controlado por QR o ticket"
+        ]
+      },
+      "finances": {
+        "title": "Finanzas",
+        "description": "Ofrenda del servicio, fondos, presupuestos y control dual.",
+        "body": "La ofrenda del domingo queda ligada al servicio. Fondos, presupuestos y cierres con el rigor que pide la tesorería.",
+        "points": [
+          "Conteo de ofrenda por servicio",
+          "Fondos, presupuestos y promesas",
+          "Umbrales de control dual",
+          "Analítica operativa"
+        ]
+      },
+      "aiAssistant": {
+        "title": "Asistente de IA",
+        "description": "IA de plataforma con créditos: chat, voz y acciones con confirmación.",
+        "body": "Tu iglesia no pega API keys. Un monedero de créditos cubre chat, voz y ayuda en el flujo de trabajo, con confirmación humana en acciones sensibles.",
+        "points": [
+          "Dock global y chat contextual",
+          "Voz Ester (Gemini) y chat (OpenAI)",
+          "Escrituras con confirmación humana",
+          "Packs de créditos sin plan mensual obligatorio"
+        ]
+      },
+      "mediaStudio": {
+        "title": "Media Studio",
+        "description": "Clips de sermón: transcripción, edición con IA y export para redes.",
+        "body": "Incluido en Plan Reino. Del audio del sermón al clip listo para publicar, con el mismo monedero de créditos de IA.",
+        "points": [
+          "Pipeline de transcripción",
+          "Editor asistido por IA",
+          "Export para redes",
+          "Límites y minutos según plan Reino"
+        ]
+      }
+    }
+  },
+  "docsPages": {
+    "eyebrow": "Guía de usuario",
+    "indexTitle": "Cómo se usa Kahal Zerem",
+    "indexDescription": "Kahal Zerem administra la iglesia de punta a punta. Esta es la misma guía de la app, publicada para quien evalúa el producto o necesita el paso a paso sin iniciar sesión.",
+    "planNote": "Algunas pantallas dependen del plan contratado y del rol de cada persona. Células, campamentos y otros módulos aparecen solo si tu iglesia los usa.",
+    "backToIndex": "← Todos los capítulos",
+    "loadError": "No se pudo cargar este capítulo. Intenta de nuevo.",
+    "rawMarkdown": "Ver markdown fuente (útil para indexación)"
+  },
+  "comparePage": {
+    "eyebrow": "Comparativa",
+    "title": "Kahal Zerem frente a otros software de iglesia",
+    "description": "Comparación factual de capacidades operativas: servicio en vivo, QR, personas, eventos, finanzas e IA.",
+    "subtitle": "No competimos solo como directorio de miembros. Competimos como sistema operativo del domingo — con módulos opcionales cuando los necesitas.",
+    "disclaimer": "Las columnas de terceros resumen lo habitual en esos productos según información pública; las capacidades exactas varían por plan y configuración. Sin estadísticas inventadas.",
+    "capability": "Capacidad",
+    "cols": {
+      "kahal": "Kahal Zerem",
+      "planningCenter": "Planning Center",
+      "tithely": "Tithely",
+      "breeze": "Breeze"
+    },
+    "rows": [
+      {
+        "label": "Mapa de asientos / ops del culto en vivo",
+        "kahal": "yes",
+        "planningCenter": "partial",
+        "tithely": "no",
+        "breeze": "no"
+      },
+      {
+        "label": "Hub QR unificado (varios propósitos)",
+        "kahal": "yes",
+        "planningCenter": "partial",
+        "tithely": "partial",
+        "breeze": "partial"
+      },
+      {
+        "label": "Personas, visitas y ministerios",
+        "kahal": "yes",
+        "planningCenter": "yes",
+        "tithely": "yes",
+        "breeze": "yes"
+      },
+      {
+        "label": "Eventos, boletos y check-in",
+        "kahal": "yes",
+        "planningCenter": "yes",
+        "tithely": "yes",
+        "breeze": "partial"
+      },
+      {
+        "label": "Finanzas / ofrenda ligada al servicio",
+        "kahal": "yes",
+        "planningCenter": "partial",
+        "tithely": "yes",
+        "breeze": "partial"
+      },
+      {
+        "label": "IA gestionada (sin API keys de la iglesia)",
+        "kahal": "yes",
+        "planningCenter": "partial",
+        "tithely": "partial",
+        "breeze": "no"
+      },
+      {
+        "label": "Media Studio (clips de sermón)",
+        "kahal": "yes",
+        "planningCenter": "no",
+        "tithely": "no",
+        "breeze": "no"
+      },
+      {
+        "label": "Módulos opcionales (p. ej. células, campamentos)",
+        "kahal": "yes",
+        "kahalNote": "Si los activas",
+        "planningCenter": "partial",
+        "tithely": "partial",
+        "breeze": "partial"
+      }
+    ],
+    "closing": "Si tu iglesia necesita operar el domingo con claridad — y añadir módulos solo cuando hace falta — Kahal Zerem está pensado para eso.",
+    "ctaRegister": "Crear cuenta",
+    "ctaFeatures": "Ver funciones",
+    "ctaDocs": "Leer la guía"
   },
   "contact": {
     "title": "Hablemos de tu iglesia",

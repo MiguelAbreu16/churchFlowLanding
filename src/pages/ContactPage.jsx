@@ -20,6 +20,7 @@ import { useMutation } from "@apollo/client";
 import { useTranslation } from "react-i18next";
 import Navbar from "../components/common/Navbar";
 import Footer from "../components/common/Footer";
+import SeoHead from "../components/common/SeoHead";
 import { SUBMIT_CONTACT_INQUIRY } from "../graphql/operations";
 import { PLANS } from "../constants/plans";
 
@@ -106,6 +107,11 @@ export default function ContactPage() {
 
   return (
     <Box sx={{ bgcolor: "background.default", minHeight: "100vh" }}>
+      <SeoHead
+        title={t("contact.title")}
+        description={t("contact.subtitle")}
+        path="/contacto"
+      />
       <Navbar />
       <Box
         sx={{

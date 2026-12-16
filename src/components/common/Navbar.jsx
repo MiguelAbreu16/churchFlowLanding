@@ -33,12 +33,12 @@ export default function Navbar() {
   const { t } = useTranslation();
 
   const NAV_LINKS = [
+    { label: t("nav.features"), to: "/features" },
     { label: t("nav.tour"), sectionId: "recorrido" },
     { label: t("nav.demos"), sectionId: "live-demos" },
-    { label: t("nav.modules"), sectionId: "modules" },
-    { label: t("nav.howItWorks"), sectionId: "how-it-works" },
+    { label: t("nav.docs"), to: "/docs" },
+    { label: t("nav.compare"), to: "/comparar" },
     { label: t("nav.pricing"), to: "/pricing" },
-    { label: t("nav.faq"), sectionId: "faq" },
     { label: t("nav.contact"), to: "/contacto" },
   ];
 

@@ -16,12 +16,13 @@ export default function Footer() {
 
   const FOOTER_LINKS = {
     [t("footer.product")]: [
-      { label: t("footer.modules"), to: "/#modules" },
+      { label: t("nav.features"), to: "/features" },
+      { label: t("nav.docs"), to: "/docs" },
+      { label: t("nav.compare"), to: "/comparar" },
       { label: t("nav.pricing"), to: "/pricing" },
       { label: t("footer.productTour"), to: "/#product-tour" },
     ],
     [t("footer.company")]: [
-      { label: t("footer.about"), to: "/#modules" },
       { label: t("footer.contact"), to: "/contacto" },
       { label: t("footer.privacy"), to: "/legal/privacidad" },
       { label: t("footer.terms"), to: "/legal/terminos" },

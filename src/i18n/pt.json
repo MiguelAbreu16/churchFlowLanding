@@ -2,6 +2,9 @@
   "nav": {
     "tour": "Percurso",
     "modules": "Módulos",
+    "features": "Funções",
+    "docs": "Guia",
+    "compare": "Comparar",
     "pricing": "Preços",
     "contact": "Contato",
     "login": "Entrar",
@@ -11,11 +14,21 @@
     "howItWorks": "Como funciona",
     "faq": "FAQ"
   },
+  "seo": {
+    "home": {
+      "title": "Kahal Zerem — Sistema operacional da igreja",
+      "description": "Do culto ao vivo ao cuidado pastoral, ministérios, eventos e finanças — com QR, papéis claros e ferramentas para cada servidor."
+    },
+    "pricing": {
+      "title": "Planos e preços",
+      "description": "Planos Semente, Crescimento e Reino. Media Studio e créditos de IA."
+    }
+  },
   "hero": {
-    "badge": "Do estacionamento ao discipulado, numa só casa",
-    "title": "Entre no templo",
-    "titleHighlight": "e veja o que cobre",
-    "subtitle": "Kahal Zerem acompanha o domingo e o que vem depois: a porta com QR, as pessoas, as células, o orçamento de um evento grande e a oferta.",
+    "badge": "O sistema operacional da igreja",
+    "title": "Administre a igreja",
+    "titleHighlight": "de ponta a ponta",
+    "subtitle": "Culto ao vivo, QR, pessoas, ministérios com turnos, eventos com orçamento, finanças e cuidado pastoral — com papéis claros para cada servidor. Os demais módulos, só se precisar.",
     "ctaTrial": "Criar conta",
     "ctaProduct": "Ver o produto",
     "trust1": "Teste sob solicitacao",
@@ -422,7 +435,8 @@
       "marketplace": "Marketplace",
       "kids": "Igreja infantil",
       "camps": "Acampamentos",
-      "network": "Rede apostólica / Sedes"
+      "network": "Rede apostólica / Sedes",
+      "mediaStudio": "Media Studio (clips de sermão)"
     },
     "features": {
       "members": "Até {{n}} membros",
@@ -480,6 +494,10 @@
       "limits": {
         "q": "O que acontece se eu atingir o limite do plano?",
         "a": "Nada é apagado. Você só não poderá adicionar mais membros, usuários, plantas ou introdutores até melhorar o plano. Semente: 500 membros e 10 usuários; Crescimento: 2.000 membros e 20 usuários; Reino: 10.000 membros."
+      },
+      "mediaStudio": {
+        "q": "O que é o Media Studio?",
+        "a": "Estúdio de clips de sermão no Plano Reino: transcrição, edição com IA e export para redes. Usa a mesma carteira de créditos; a igreja não cola API keys."
       }
     }
   },
@@ -492,7 +510,7 @@
     "contact": "Falar com vendas"
   },
   "footer": {
-    "tagline": "A casa da igreja: porta, pessoas, células, evento grande e oferta num só lugar.",
+    "tagline": "O sistema operacional da igreja: culto, pessoas, ministérios, eventos e finanças num só lugar.",
     "product": "Produto",
     "company": "Empresa",
     "modules": "Módulos",

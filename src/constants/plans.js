@@ -32,6 +32,7 @@ const KINGDOM_MODULES = [
   "kids",
   "camps",
   "network",
+  "mediaStudio",
 ];
 
 export const PLANS = [

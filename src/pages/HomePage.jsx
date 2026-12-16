@@ -1,6 +1,9 @@
+import { useTranslation } from "react-i18next";
 import Navbar from "../components/common/Navbar";
 import Footer from "../components/common/Footer";
 import StickyMobileCta from "../components/common/StickyMobileCta";
+import SeoHead from "../components/common/SeoHead";
+import FaqJsonLd from "../components/common/FaqJsonLd";
 import HeroSection from "../components/home/HeroSection";
 import ChurchAiStarSection from "../components/home/ChurchAiStarSection";
 import ChurchWalkSection from "../components/home/ChurchWalkSection";
@@ -17,8 +20,16 @@ import FAQSection from "../components/home/FAQSection";
 import CTABanner from "../components/home/CTABanner";
 
 export default function HomePage() {
+  const { t } = useTranslation();
+
   return (
     <>
+      <SeoHead
+        title={t("seo.home.title")}
+        description={t("seo.home.description")}
+        path="/"
+      />
+      <FaqJsonLd />
       <Navbar />
       <main>
         <HeroSection />

@@ -2,6 +2,9 @@
   "nav": {
     "tour": "Parcours",
     "modules": "Modules",
+    "features": "Fonctions",
+    "docs": "Guide",
+    "compare": "Comparer",
     "pricing": "Tarifs",
     "contact": "Contact",
     "login": "Connexion",
@@ -11,11 +14,21 @@
     "howItWorks": "Comment ça marche",
     "faq": "FAQ"
   },
+  "seo": {
+    "home": {
+      "title": "Kahal Zerem — Système d’exploitation de l’église",
+      "description": "Du culte en direct au soin pastoral, ministères, événements et finances — avec QR, rôles clairs et outils pour chaque serviteur."
+    },
+    "pricing": {
+      "title": "Plans et tarifs",
+      "description": "Plans Semilla, Crecimiento et Reino. Media Studio et crédits IA."
+    }
+  },
   "hero": {
-    "badge": "Du parking au discipulat, dans une seule maison",
-    "title": "Entrez dans le temple",
-    "titleHighlight": "et voyez ce qu'il couvre",
-    "subtitle": "Kahal Zerem accompagne le dimanche et la suite : la porte avec un QR, les personnes, les cellules, le budget d'un grand événement et l'offrande.",
+    "badge": "Le système d’exploitation de l’église",
+    "title": "Gérez l’église",
+    "titleHighlight": "de bout en bout",
+    "subtitle": "Culte en direct, QR, personnes, ministères avec tours, événements avec budget, finances et soin pastoral — avec des rôles clairs. Les autres modules, seulement si besoin.",
     "ctaTrial": "Creer un compte",
     "ctaProduct": "Voir le produit",
     "trust1": "Essai sur demande",
@@ -422,7 +435,8 @@
       "marketplace": "Marketplace",
       "kids": "Église des enfants",
       "camps": "Camps",
-      "network": "Réseau apostolique / Sites"
+      "network": "Réseau apostolique / Sites",
+      "mediaStudio": "Media Studio (clips de sermon)"
     },
     "features": {
       "members": "Jusqu'à {{n}} membres",
@@ -480,6 +494,10 @@
       "limits": {
         "q": "Que se passe-t-il si j'atteins la limite de mon forfait ?",
         "a": "Rien n'est supprimé. Vous ne pourrez simplement plus ajouter de membres, utilisateurs, plans ou placeurs avant d'améliorer votre forfait. Semence : 500 membres et 10 utilisateurs ; Croissance : 2 000 membres et 20 utilisateurs ; Royaume : 10 000 membres."
+      },
+      "mediaStudio": {
+        "q": "Qu’est-ce que Media Studio ?",
+        "a": "Studio de clips de sermon inclus dans Reino : transcription, édition assistée par IA et export pour les réseaux. Même portefeuille de crédits IA ; pas de clés API à coller."
       }
     }
   },
@@ -492,7 +510,7 @@
     "contact": "Contacter les ventes"
   },
   "footer": {
-    "tagline": "La maison de l'église : porte, personnes, cellules, grand événement et offrande au même endroit.",
+    "tagline": "Le système d’exploitation de l’église : culte, personnes, ministères, événements et finances en un seul lieu.",
     "product": "Produit",
     "company": "Entreprise",
     "modules": "Modules",

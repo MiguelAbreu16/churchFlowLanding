@@ -2,6 +2,9 @@
   "nav": {
     "tour": "Tour",
     "modules": "Modules",
+    "features": "Features",
+    "docs": "Guide",
+    "compare": "Compare",
     "pricing": "Pricing",
     "contact": "Contact",
     "login": "Log in",
@@ -11,11 +14,21 @@
     "howItWorks": "How it works",
     "faq": "FAQ"
   },
+  "seo": {
+    "home": {
+      "title": "Kahal Zerem — The church operating system",
+      "description": "From live service to pastoral care, ministries, events, and finances — with QR, clear roles, and tools for every volunteer. Optional modules by plan."
+    },
+    "pricing": {
+      "title": "Plans and pricing",
+      "description": "Seed, Growth, and Kingdom plans. Media Studio and AI credits. Pick what your church needs."
+    }
+  },
   "hero": {
-    "badge": "From the parking lot to discipleship, in one house",
-    "title": "Step into the church",
-    "titleHighlight": "and see what it covers",
-    "subtitle": "Kahal Zerem stays with Sunday and what follows: the door with a QR, the people, the cells, the budget of a large event, and the offering.",
+    "badge": "The church operating system",
+    "title": "Run the church",
+    "titleHighlight": "end to end",
+    "subtitle": "Live service, QR, people, ministry shifts, large-event budgets, finances, and pastoral care — with clear roles for every server. Other modules only if you need them.",
     "ctaTrial": "Create account",
     "ctaProduct": "See the product",
     "trust1": "Trial on request",
@@ -422,7 +435,8 @@
       "marketplace": "Marketplace",
       "kids": "Kids church",
       "camps": "Camps",
-      "network": "Apostle network / Campuses"
+      "network": "Apostle network / Campuses",
+      "mediaStudio": "Media Studio (sermon clips)"
     },
     "features": {
       "members": "Up to {{n}} members",
@@ -461,9 +475,13 @@
         "q": "Can I cancel anytime?",
         "a": "Yes, with no penalty. Access continues until the end of the paid period."
       },
+      "mediaStudio": {
+        "q": "What is Media Studio?",
+        "a": "Sermon clip studio included in Kingdom: transcription, AI-assisted editing, and export for social. Uses the same platform AI credit wallet; churches do not paste API keys."
+      },
       "reino": {
         "q": "What does the Kingdom Plan include?",
-        "a": "Every module (including Kids, Camps, Marketplace and the Apostle multi-site network), up to 10,000 members, unlimited users and ushers, up to 50 layouts of 10,000 seats, a 20% campus discount and priority support."
+        "a": "Everything in Growth, plus Kids, Camps, Marketplace, Apostle multi-site, and Media Studio; up to 10,000 members, unlimited users and ushers, up to 50 layouts of 10,000 seats, a 20% campus discount and priority support. Modules like cells or camps appear only if your church uses them."
       },
       "apostol": {
         "q": "What is Apostle / Multi-site?",
@@ -492,7 +510,7 @@
     "contact": "Contact sales"
   },
   "footer": {
-    "tagline": "The church house: door, people, cells, a large event, and the offering in one place.",
+    "tagline": "The church operating system: service, people, ministries, events, and finances in one place.",
     "product": "Product",
     "company": "Company",
     "modules": "Modules",
@@ -503,6 +521,180 @@
     "contact": "Contact",
     "rights": "All rights reserved.",
     "madeFor": "Made for the global Church."
+  },
+  "featuresPages": {
+    "eyebrow": "Product core",
+    "indexTitle": "Run the church end to end",
+    "indexDescription": "Operational core: live service, QR, people, ministry shifts, events, finances, and AI. Other modules (cells, camps, kids) are available by plan — only if you need them.",
+    "ctaRegister": "Create account",
+    "ctaPricing": "See plans",
+    "ctaDocs": "Read the guide",
+    "moreTitle": "More from the core",
+    "items": {
+      "liveService": {
+        "title": "Live service",
+        "description": "Seat map, Pulse, usher terminal, and real-time incidents.",
+        "body": "Sunday is not a form — it is a live command center. See the sanctuary, raise an incident, and close the service without losing the aisle.",
+        "points": [
+          "Seat maps and room layouts",
+          "Pulse as the service command center",
+          "Usher tablet terminal",
+          "Parking and incidents in one flow"
+        ]
+      },
+      "qrHub": {
+        "title": "QR Hub",
+        "description": "One code fabric for signup, shifts, screens, and more.",
+        "body": "Create and regenerate codes from one hub. The same digital door opens signup, shifts, sanctuary screens, or other public paths — without a separate app per flow.",
+        "points": [
+          "QR page builder",
+          "Regenerable tokens by purpose",
+          "Hybrid public signup",
+          "Links people open without an account"
+        ]
+      },
+      "people": {
+        "title": "People and care",
+        "description": "Directory, visits, new believers, ministries, and shifts.",
+        "body": "People who walk in should not disappear into a spreadsheet. Visits, members, ministries, and shifts live in one care layer.",
+        "points": [
+          "Directory and profiles",
+          "Visits and new-believer pipelines",
+          "Ministries and shifts",
+          "Team roles and permissions"
+        ]
+      },
+      "events": {
+        "title": "Events and access",
+        "description": "Catalog, tickets, check-in, and large-event plans.",
+        "body": "From a special service to a budgeted event: reservation, ticket, and door in one system.",
+        "points": [
+          "Events and tickets",
+          "Door check-in",
+          "Large-event plans and budgets",
+          "Access via QR or ticket"
+        ]
+      },
+      "finances": {
+        "title": "Finances",
+        "description": "Service offering, funds, budgets, and dual control.",
+        "body": "Sunday’s offering stays tied to the service. Funds, budgets, and period close with the rigor treasury needs.",
+        "points": [
+          "Offering counts per service",
+          "Funds, budgets, and pledges",
+          "Dual-control thresholds",
+          "Operational analytics"
+        ]
+      },
+      "aiAssistant": {
+        "title": "AI assistant",
+        "description": "Platform AI with credits: chat, voice, and confirmed actions.",
+        "body": "Churches do not paste API keys. One credit wallet covers chat, voice, and workflow help, with human confirmation on sensitive writes.",
+        "points": [
+          "Global dock and contextual chat",
+          "Ester voice (Gemini) and chat (OpenAI)",
+          "Human-confirmed writes",
+          "Credit packs without a mandatory AI subscription"
+        ]
+      },
+      "mediaStudio": {
+        "title": "Media Studio",
+        "description": "Sermon clips: transcription, AI editing, and social export.",
+        "body": "Included in Kingdom. From sermon audio to a publish-ready clip, using the same AI credit wallet.",
+        "points": [
+          "Transcription pipeline",
+          "AI-assisted editor",
+          "Social export",
+          "Kingdom plan minutes and limits"
+        ]
+      }
+    }
+  },
+  "docsPages": {
+    "eyebrow": "User guide",
+    "indexTitle": "How to use Kahal Zerem",
+    "indexDescription": "Kahal Zerem runs the church end to end. This is the same in-app guide, published for anyone evaluating the product or needing step-by-step help without signing in.",
+    "planNote": "Some screens depend on the contracted plan and each person’s role. Cells, camps, and other modules appear only if your church uses them.",
+    "backToIndex": "← All chapters",
+    "loadError": "Could not load this chapter. Try again.",
+    "rawMarkdown": "View source markdown (useful for indexing)"
+  },
+  "comparePage": {
+    "eyebrow": "Comparison",
+    "title": "Kahal Zerem vs other church software",
+    "description": "Factual comparison of operational capabilities: live service, QR, people, events, finances, and AI.",
+    "subtitle": "We are not only a member directory. We compete as Sunday’s operating system — with optional modules when you need them.",
+    "disclaimer": "Third-party columns summarize what those products typically offer from public information; exact capabilities vary by plan and setup. No invented stats.",
+    "capability": "Capability",
+    "cols": {
+      "kahal": "Kahal Zerem",
+      "planningCenter": "Planning Center",
+      "tithely": "Tithely",
+      "breeze": "Breeze"
+    },
+    "rows": [
+      {
+        "label": "Seat map / live service ops",
+        "kahal": "yes",
+        "planningCenter": "partial",
+        "tithely": "no",
+        "breeze": "no"
+      },
+      {
+        "label": "Unified QR hub (many purposes)",
+        "kahal": "yes",
+        "planningCenter": "partial",
+        "tithely": "partial",
+        "breeze": "partial"
+      },
+      {
+        "label": "People, visits, and ministries",
+        "kahal": "yes",
+        "planningCenter": "yes",
+        "tithely": "yes",
+        "breeze": "yes"
+      },
+      {
+        "label": "Events, tickets, and check-in",
+        "kahal": "yes",
+        "planningCenter": "yes",
+        "tithely": "yes",
+        "breeze": "partial"
+      },
+      {
+        "label": "Finances / offering tied to service",
+        "kahal": "yes",
+        "planningCenter": "partial",
+        "tithely": "yes",
+        "breeze": "partial"
+      },
+      {
+        "label": "Managed AI (no church API keys)",
+        "kahal": "yes",
+        "planningCenter": "partial",
+        "tithely": "partial",
+        "breeze": "no"
+      },
+      {
+        "label": "Media Studio (sermon clips)",
+        "kahal": "yes",
+        "planningCenter": "no",
+        "tithely": "no",
+        "breeze": "no"
+      },
+      {
+        "label": "Optional modules (e.g. cells, camps)",
+        "kahal": "yes",
+        "kahalNote": "If you enable them",
+        "planningCenter": "partial",
+        "tithely": "partial",
+        "breeze": "partial"
+      }
+    ],
+    "closing": "If your church needs to run Sunday with clarity — and add modules only when required — Kahal Zerem is built for that.",
+    "ctaRegister": "Create account",
+    "ctaFeatures": "See features",
+    "ctaDocs": "Read the guide"
   },
   "contact": {
     "title": "Let's talk about your church",
