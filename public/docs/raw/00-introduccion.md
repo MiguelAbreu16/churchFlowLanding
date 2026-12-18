@@ -40,4 +40,4 @@ Abre el capítulo del trabajo que tienes hoy. No hace falta leer la guía de pri
 
 **Sede.** En una red de varias iglesias, eliges primero la sede activa. Sin esa elección ves la red, la facturación y tu cuenta, y no el culto ni las personas de un campus.
 
-El idioma de la app se cambia en **Administración → Ajustes**. Esta guía está en español. Si el problema es la cuenta o un error que esta guía no resuelve, abre **Administración → Soporte**.
+Kahal Zerem está disponible en **5 idiomas**: español, inglés, portugués, francés y criollo haitiano. El idioma de la app se cambia en **Administración → Ajustes**. Esta guía está en español. Si el problema es la cuenta o un error que esta guía no resuelve, abre **Administración → Soporte**.

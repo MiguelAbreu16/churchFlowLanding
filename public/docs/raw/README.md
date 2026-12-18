@@ -2,6 +2,8 @@
 
 **Kahal Zerem es el sistema operativo de la iglesia:** del culto en vivo al cuidado pastoral, los ministerios, los eventos y las finanzas — con QR, roles claros y herramientas que alivian el trabajo de cada servidor.
 
+La plataforma está disponible en **5 idiomas**: español, inglés, portugués, francés y criollo haitiano.
+
 Esta guía está escrita para quien hace ese trabajo: pastor, líder, ujier, voluntario o administrador.
 
 Cada capítulo abre con qué es esa área y para qué se usa. Después vienen tareas. Una tarea te dice cuándo hacerla, qué pulsar y cómo sabes que quedó guardada.

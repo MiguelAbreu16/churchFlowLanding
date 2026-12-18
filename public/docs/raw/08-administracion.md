@@ -90,7 +90,7 @@ Hazlo al entrar por primera vez, al cambiar el idioma y antes de imprimir entrad
 3. En **Branding**, sube el logo y el color que verán el inicio de sesión y los portales.
 4. Revisa **Impresión** antes de imprimir entradas.
 
-El idioma cambia los textos de tu sesión. El logo cambia lo que ven también quienes no tienen cuenta. La zona horaria define la hora de los cultos, los turnos y los reportes. Una zona distinta a la de la ciudad de la iglesia desfasa esos horarios.
+La app tiene **5 idiomas**: español, inglés, portugués, francés y criollo haitiano. El idioma cambia los textos de tu sesión. El logo cambia lo que ven también quienes no tienen cuenta. La zona horaria define la hora de los cultos, los turnos y los reportes. Una zona distinta a la de la ciudad de la iglesia desfasa esos horarios.
 
 ---
 

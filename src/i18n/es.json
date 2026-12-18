@@ -17,7 +17,7 @@
   "seo": {
     "home": {
       "title": "Kahal Zerem — Sistema operativo de la iglesia",
-      "description": "Del culto en vivo al cuidado pastoral, ministerios, eventos y finanzas — con QR, roles claros y herramientas para cada servidor. Módulos opcionales según tu plan."
+      "description": "Del culto en vivo al cuidado pastoral, ministerios, eventos y finanzas. Disponible en 5 idiomas: español, inglés, portugués, francés y criollo haitiano."
     },
     "pricing": {
       "title": "Planes y precios",
@@ -36,7 +36,7 @@
     "trust3": "Cancela cuando quieras",
     "proof1": "Diseñado para equipos de servicio dominicales",
     "proof2": "Listo para congregaciones en crecimiento",
-    "proof3": "Sin estadísticas inventadas — producto real"
+    "proof3": "5 idiomas: español, inglés, portugués, francés y criollo haitiano"
   },
   "walk": {
     "eyebrow": "Dentro de la iglesia",
@@ -518,6 +518,10 @@
         "q": "¿Puedo cancelar cuando quiera?",
         "a": "Sí, sin penalización. Tu acceso continúa hasta el fin del período pagado."
       },
+      "languages": {
+        "q": "¿En cuántos idiomas está disponible Kahal Zerem?",
+        "a": "En 5 idiomas: español, inglés, portugués, francés y criollo haitiano. En la app eliges el idioma en Administración → Ajustes; en la web oficial usas el selector de idioma."
+      },
       "mediaStudio": {
         "q": "¿Qué es Media Studio?",
         "a": "Es el estudio de clips de sermón incluido en Plan Reino: transcripción, edición asistida por IA y export listo para redes. Usa el mismo monedero de créditos de IA de la plataforma; tu iglesia no pega API keys."
@@ -553,7 +557,7 @@
     "contact": "Contactar ventas"
   },
   "footer": {
-    "tagline": "El sistema operativo de la iglesia: culto, personas, ministerios, eventos y finanzas en un solo lugar.",
+    "tagline": "El sistema operativo de la iglesia: culto, personas, ministerios, eventos y finanzas. 5 idiomas: español, inglés, portugués, francés y criollo haitiano.",
     "product": "Producto",
     "company": "Compañía",
     "modules": "Módulos",
@@ -656,7 +660,7 @@
   "docsPages": {
     "eyebrow": "Guía de usuario",
     "indexTitle": "Cómo se usa Kahal Zerem",
-    "indexDescription": "Kahal Zerem administra la iglesia de punta a punta. Esta es la misma guía de la app, publicada para quien evalúa el producto o necesita el paso a paso sin iniciar sesión.",
+    "indexDescription": "Kahal Zerem administra la iglesia de punta a punta y está disponible en 5 idiomas: español, inglés, portugués, francés y criollo haitiano. Esta es la misma guía de la app, publicada para quien evalúa el producto o necesita el paso a paso sin iniciar sesión.",
     "planNote": "Algunas pantallas dependen del plan contratado y del rol de cada persona. Células, campamentos y otros módulos aparecen solo si tu iglesia los usa.",
     "backToIndex": "← Todos los capítulos",
     "loadError": "No se pudo cargar este capítulo. Intenta de nuevo.",

@@ -17,7 +17,7 @@
   "seo": {
     "home": {
       "title": "Kahal Zerem — Système d’exploitation de l’église",
-      "description": "Du culte en direct au soin pastoral, ministères, événements et finances — avec QR, rôles clairs et outils pour chaque serviteur."
+      "description": "Kahal Zerem — Le système d’exploitation de l’église. Disponible en 5 langues : espagnol, anglais, portugais, français et créole haïtien."
     },
     "pricing": {
       "title": "Plans et tarifs",
@@ -36,7 +36,7 @@
     "trust3": "Résiliez à tout moment",
     "proof1": "Conçu pour les équipes du culte du dimanche",
     "proof2": "Prêt pour les congrégations en croissance",
-    "proof3": "Pas de fausses statistiques — produit réel"
+    "proof3": "5 langues : espagnol, anglais, portugais, français et créole haïtien"
   },
   "demo": {
     "title": "Carte en direct (démo)",
@@ -498,6 +498,10 @@
       "mediaStudio": {
         "q": "Qu’est-ce que Media Studio ?",
         "a": "Studio de clips de sermon inclus dans Reino : transcription, édition assistée par IA et export pour les réseaux. Même portefeuille de crédits IA ; pas de clés API à coller."
+      },
+      "languages": {
+        "q": "En combien de langues Kahal Zerem est-il disponible ?",
+        "a": "En 5 langues : espagnol, anglais, portugais, français et créole haïtien. Dans l’app, choisissez la langue dans Administration → Réglages ; sur le site officiel, utilisez le sélecteur de langue."
       }
     }
   },
@@ -510,7 +514,7 @@
     "contact": "Contacter les ventes"
   },
   "footer": {
-    "tagline": "Le système d’exploitation de l’église : culte, personnes, ministères, événements et finances en un seul lieu.",
+    "tagline": "Le système d’exploitation de l’église : culte, personnes, ministères, événements et finances. 5 langues : espagnol, anglais, portugais, français et créole haïtien.",
     "product": "Produit",
     "company": "Entreprise",
     "modules": "Modules",

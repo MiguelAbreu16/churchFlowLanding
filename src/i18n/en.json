@@ -17,7 +17,7 @@
   "seo": {
     "home": {
       "title": "Kahal Zerem — The church operating system",
-      "description": "From live service to pastoral care, ministries, events, and finances — with QR, clear roles, and tools for every volunteer. Optional modules by plan."
+      "description": "Kahal Zerem — The church operating system. Available in 5 languages: Spanish, English, Portuguese, French, and Haitian Creole."
     },
     "pricing": {
       "title": "Plans and pricing",
@@ -36,7 +36,7 @@
     "trust3": "Cancel anytime",
     "proof1": "Built for Sunday service teams",
     "proof2": "Ready for growing congregations",
-    "proof3": "No fake stats — real product"
+    "proof3": "5 languages: Spanish, English, Portuguese, French, and Haitian Creole"
   },
   "demo": {
     "title": "Live map (demo)",
@@ -498,6 +498,10 @@
       "limits": {
         "q": "What happens if I reach my plan limit?",
         "a": "Nothing is deleted. You just can't add more members, users, layouts or ushers until you upgrade. Seed: 500 members and 10 users; Growth: 2,000 members and 20 users; Kingdom: 10,000 members."
+      },
+      "languages": {
+        "q": "How many languages is Kahal Zerem available in?",
+        "a": "Five languages: Spanish, English, Portuguese, French, and Haitian Creole. In the app, choose the language under Administration → Settings; on the public site, use the language selector."
       }
     }
   },
@@ -510,7 +514,7 @@
     "contact": "Contact sales"
   },
   "footer": {
-    "tagline": "The church operating system: service, people, ministries, events, and finances in one place.",
+    "tagline": "The church operating system: service, people, ministries, events, and finances. 5 languages: Spanish, English, Portuguese, French, and Haitian Creole.",
     "product": "Product",
     "company": "Company",
     "modules": "Modules",
@@ -613,7 +617,7 @@
   "docsPages": {
     "eyebrow": "User guide",
     "indexTitle": "How to use Kahal Zerem",
-    "indexDescription": "Kahal Zerem runs the church end to end. This is the same in-app guide, published for anyone evaluating the product or needing step-by-step help without signing in.",
+    "indexDescription": "Kahal Zerem runs the church end to end and is available in 5 languages: Spanish, English, Portuguese, French, and Haitian Creole. This is the same in-app guide, published for anyone evaluating the product or needing step-by-step help without signing in.",
     "planNote": "Some screens depend on the contracted plan and each person’s role. Cells, camps, and other modules appear only if your church uses them.",
     "backToIndex": "← All chapters",
     "loadError": "Could not load this chapter. Try again.",

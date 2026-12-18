@@ -17,7 +17,7 @@
   "seo": {
     "home": {
       "title": "Kahal Zerem — Sistèm operasyon legliz la",
-      "description": "Soti nan sèvis an dirèk rive nan swen pastoral, ministè, evènman ak finans — ak QR, wòl klè ak zouti pou chak sèvitè."
+      "description": "Kahal Zerem — Sistèm operasyon legliz la. Disponib nan 5 lang: panyòl, angle, portugè, franse ak kreyòl ayisyen."
     },
     "pricing": {
       "title": "Plan ak pri",
@@ -36,7 +36,7 @@
     "trust3": "Anile nenpòt lè",
     "proof1": "Fèt pou ekip sèvis dimanch",
     "proof2": "Pare pou kongregasyon k ap grandi",
-    "proof3": "Pa gen fo estatistik — pwodwi reyèl"
+    "proof3": "5 lang: panyòl, angle, portugè, franse ak kreyòl ayisyen"
   },
   "demo": {
     "title": "Kat an dirèk (demo)",
@@ -498,6 +498,10 @@
       "mediaStudio": {
         "q": "Kisa Media Studio ye?",
         "a": "Estidyo clip sèmòn nan Plan Reino: transkripsyon, koreksyon ak IA, epi ekspòte pou rezo. Menm bous kredi IA; legliz la pa kole kle API."
+      },
+      "languages": {
+        "q": "Nan konbyen lang Kahal Zerem disponib?",
+        "a": "Nan 5 lang: panyòl, angle, portugè, franse ak kreyòl ayisyen. Nan aplikasyon an, chwazi lang nan Administrasyon → Ajisteman; sou sit ofisyèl la, itilize selektè lang lan."
       }
     }
   },
@@ -510,7 +514,7 @@
     "contact": "Kontakte lavant"
   },
   "footer": {
-    "tagline": "Sistèm operasyon legliz la: sèvis, moun, ministè, evènman ak finans nan yon sèl kote.",
+    "tagline": "Sistèm operasyon legliz la: sèvis, moun, ministè, evènman ak finans. 5 lang: panyòl, angle, portugè, franse ak kreyòl ayisyen.",
     "product": "Pwodwi",
     "company": "Konpayi",
     "modules": "Modil",

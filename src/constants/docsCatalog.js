@@ -7,7 +7,7 @@ export const DOC_CHAPTERS = [
     slug: "introduccion",
     file: "00-introduccion.md",
     title: "Introducción",
-    summary: "Qué es Kahal Zerem (operación de punta a punta) y cómo leer una tarea.",
+    summary: "Qué es Kahal Zerem, los 5 idiomas disponibles y cómo leer una tarea.",
   },
   {
     slug: "acceso-cuenta-y-portales",

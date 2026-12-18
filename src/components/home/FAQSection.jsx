@@ -16,6 +16,7 @@ const FAQ_KEYS = [
   "plans",
   "limits",
   "cancel",
+  "languages",
   "mediaStudio",
   "camps",
   "kids",

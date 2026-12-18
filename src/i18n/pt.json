@@ -17,7 +17,7 @@
   "seo": {
     "home": {
       "title": "Kahal Zerem — Sistema operacional da igreja",
-      "description": "Do culto ao vivo ao cuidado pastoral, ministérios, eventos e finanças — com QR, papéis claros e ferramentas para cada servidor."
+      "description": "Kahal Zerem — O sistema operacional da igreja. Disponível em 5 idiomas: espanhol, inglês, português, francês e crioulo haitiano."
     },
     "pricing": {
       "title": "Planos e preços",
@@ -36,7 +36,7 @@
     "trust3": "Cancele quando quiser",
     "proof1": "Feito para equipes de culto de domingo",
     "proof2": "Pronto para congregações em crescimento",
-    "proof3": "Sem estatísticas falsas — produto real"
+    "proof3": "5 idiomas: espanhol, inglês, português, francês e crioulo haitiano"
   },
   "demo": {
     "title": "Mapa ao vivo (demo)",
@@ -498,6 +498,10 @@
       "mediaStudio": {
         "q": "O que é o Media Studio?",
         "a": "Estúdio de clips de sermão no Plano Reino: transcrição, edição com IA e export para redes. Usa a mesma carteira de créditos; a igreja não cola API keys."
+      },
+      "languages": {
+        "q": "Em quantos idiomas o Kahal Zerem está disponível?",
+        "a": "Em 5 idiomas: espanhol, inglês, português, francês e crioulo haitiano. No app, escolha o idioma em Administração → Ajustes; no site oficial, use o seletor de idioma."
       }
     }
   },
@@ -510,7 +514,7 @@
     "contact": "Falar com vendas"
   },
   "footer": {
-    "tagline": "O sistema operacional da igreja: culto, pessoas, ministérios, eventos e finanças num só lugar.",
+    "tagline": "O sistema operacional da igreja: culto, pessoas, ministérios, eventos e finanças. 5 idiomas: espanhol, inglês, português, francês e crioulo haitiano.",
     "product": "Produto",
     "company": "Empresa",
     "modules": "Módulos",
